@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>내 첫 번째 웹페이지</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      max-width: 720px;
+      margin: 40px auto;
+      padding: 0 16px;
+      line-height: 1.6;
+    }
+    header, footer {
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>안녕하세요!</h1>
+    <nav>
+      <a href="#about">소개</a> |
+      <a href="#contact">연락처</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>소개</h2>
+      <p>이 파일은 웹사이트 접속 시 가장 먼저 열리는 기본 <code>index.html</code> 예제입니다.</p>
+      <button type="button" onclick="sayHello()">인사하기</button>
+      <p id="greeting"></p>
+    </section>
+
+    <section id="contact">
+      <h2>연락처</h2>
+      <p>이메일: example@example.com</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 내 사이트</p>
+  </footer>
+
+  <script>
+    function sayHello() {
+      document.getElementById('greeting').textContent = '반가워요! 버튼이 잘 작동합니다.';
+    }
+  </script>
+</body>
+</html>
